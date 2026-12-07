@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="YOUR_GITHUB_URL">GitHub</a>
+  <a href="https://www.linkedin.com/in/geethika-reddy-madireddy-0b9539311/">LinkedIn</a> •
+  <a href="https://github.com/GeethikaReddy10">GitHub</a>
 </p>
 
 ---

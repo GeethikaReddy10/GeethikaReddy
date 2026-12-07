@@ -1,36 +1,76 @@
 
-# Hi, I'm Geethika 👋
+<h1 align="center">Hi 👋, I'm Geethika</h1>
 
-### Aspiring Machine Learning Engineer | AI & ML Student
+<h3 align="center">
+  Aspiring Machine Learning Engineer | AI & ML Student
+</h3>
 
-I'm currently building my foundation in Machine Learning, 
-Data Science, and Artificial Intelligence.
+<p align="center">
+  Building my foundation in Machine Learning, Data Science,
+  and Artificial Intelligence.
+</p>
 
-🎯 My Goal: Become a skilled Machine Learning Engineer.
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
+  <a href="YOUR_GITHUB_URL">GitHub</a>
+</p>
 
-### 🌱 Currently Learning
+---
+
+## About Me
+
+- 🎓 B.Tech student specializing in Artificial Intelligence & Machine Learning.
+- 🌱 Currently learning Python, Linear Algebra, NumPy and Pandas.
+- 🤖 Interested in Machine Learning, Deep Learning and AI.
+- 📚 Preparing for GATE DA 2027.
+- 🎯 Working towards becoming a Machine Learning Engineer.
+- 💡 Believe in learning by building and experimenting.
+
+## Technical Skills
+
+**Languages**
 - Python
-- NumPy and Pandas
-- Linear Algebra
-- Machine Learning
-- Data Science
 
-### 🛠️ Technologies & Tools
-- Python
+**Libraries & Tools**
+- NumPy (Learning)
+- Pandas (Learning)
 - Git & GitHub
 - Jupyter Notebook
 
-### 📚 My Learning Journey
-- Strengthening Python fundamentals
-- Practicing mathematical concepts
-- Learning data analysis
-- Building Machine Learning projects
-- Preparing for GATE DA 2027
+**Core Areas**
+- Machine Learning
+- Data Science
+- Linear Algebra
+- Artificial Intelligence
 
-### 📫 Connect With Me
-- LinkedIn: Add your LinkedIn URL
-- GitHub: Add your GitHub profile URL
+## Current Focus
+
+- Strengthening Python fundamentals.
+- Practicing mathematical foundations.
+- Learning data manipulation and analysis.
+- Implementing Machine Learning algorithms.
+- Building real-world projects.
+
+## My Learning Journey
+
+| Area | Status |
+|---|---|
+| Python | Beginner |
+| Linear Algebra | Learning |
+| NumPy | Upcoming |
+| Pandas | Upcoming |
+| Machine Learning | Theory |
+| Projects | Upcoming |
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" height="160"/>
+</p>
 
 ---
-*Learning, building, and improving every day.*
- 
+
+<p align="center">
+  <i>Learning consistently. Building intelligently. Growing every day.</i>
+</p>

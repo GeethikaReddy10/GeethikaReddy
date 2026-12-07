@@ -1,29 +1,36 @@
-# Hi, I'm Geethika! 👋
 
-🎓 B.Tech student specializing in Artificial Intelligence and Machine Learning.
+# Hi, I'm Geethika 👋
 
-🤖 Aspiring Machine Learning Engineer interested in building practical ML solutions.
+### Aspiring Machine Learning Engineer | AI & ML Student
+
+I'm currently building my foundation in Machine Learning, 
+Data Science, and Artificial Intelligence.
+
+🎯 My Goal: Become a skilled Machine Learning Engineer.
 
 ### 🌱 Currently Learning
-- Python Programming
+- Python
 - NumPy and Pandas
-- Mathematics for Machine Learning
-- Machine Learning Algorithms
-- Data Analysis
+- Linear Algebra
+- Machine Learning
+- Data Science
 
-### 🎯 My Goals
-- Build practical Machine Learning projects.
-- Strengthen my programming and problem-solving skills.
-- Contribute to real-world projects.
-- Secure a Machine Learning internship.
+### 🛠️ Technologies & Tools
+- Python
+- Git & GitHub
+- Jupyter Notebook
 
-### 🛠️ Tools & Technologies
-- Python (Beginner)
-- Google Colab
-- Git and GitHub (Learning)
+### 📚 My Learning Journey
+- Strengthening Python fundamentals
+- Practicing mathematical concepts
+- Learning data analysis
+- Building Machine Learning projects
+- Preparing for GATE DA 2027
 
-### 📌 My Learning Journey
-I document my daily learning, experiments, and projects as I grow towards becoming a Machine Learning Engineer.
+### 📫 Connect With Me
+- LinkedIn: Add your LinkedIn URL
+- GitHub: Add your GitHub profile URL
 
-### 🔗 Connect With Me
-- LinkedIn: 
+---
+*Learning, building, and improving every day.*
+ 
